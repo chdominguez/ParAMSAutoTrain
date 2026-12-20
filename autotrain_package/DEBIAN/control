@@ -1,5 +1,5 @@
 Package: autotrain
 Version: 1.5-1
 Architecture: all
-Maintainer: Christian Domínguez Dalmases christian.dominguez@ub.edu
+Maintainer: Christian Domínguez Dalmases <34599976+chdominguez@users.noreply.github.com>
 Description: Simple parametrization of ReaxFF forcefields.
